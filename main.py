@@ -38,3 +38,19 @@ print(f"Student Name: {student.student_name}, ID: {student.student_id}")
 
 portal = CoursePortal("ComputerScience 118")
 portal.accept_submission(student.student_name)
+
+quiz1 = Quiz("CS Long Quiz 1", 100, 30)
+quiz1.submit_work(30)
+
+quiz2 = Quiz("CS Long Quiz 2", 100, 50)
+quiz2.submit_work(45)
+
+essay1 = Essay("Cs Essay 1", 100, 500)
+essay1.submit_work(600)
+
+essay2 = Essay("Cs Essay 2", 100,400)
+essay2.submit_work(250)
+
+mixed_assignments = [quiz1, quiz2, essay1, essay2]
+grader = BatchGrader()
+grader.process_grades(mixed_assignments, student)

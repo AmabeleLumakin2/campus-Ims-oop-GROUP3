@@ -1,3 +1,5 @@
+from base_task import AcademicTask
+
 class Quiz(AcademicTask):
     def __init__(self, title, max_points, total_questions):
         super().__init__(title, max_points)
@@ -17,10 +19,12 @@ class Quiz(AcademicTask):
     def get_details(self):
         print(f"[QUIZ] {self.title} - Max Points: {self.max_points}")
 
-quiz1 = Quiz("Math Quiz", 100, 10)
 
-quiz1.submit_work(8)
-print("Grade:", quiz1.grade_work())
-quiz1.grade_work()
-quiz1.get_details()
-print("Graded:", quiz1.is_graded)
+#TEST RUN
+#quiz1 = Quiz("Math Quiz", 100, 10)
+
+#quiz1.submit_work(8)
+#print("Grade:", quiz1.grade_work())
+#quiz1.grade_work()
+#quiz1.get_details()
+#print("Graded:", quiz1.is_graded)

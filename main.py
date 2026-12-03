@@ -3,8 +3,8 @@ from base_task import AcademicTask
 from student import StudentProfile
 from portal import CoursePortal
 
-print("STUDENT PROFILE")
-student = StudentProfile("Alex", "123")
+print("\n=== STUDENT PROFILE ===")
+student = StudentProfile("Alex", "0123")
 print(f"Student Name: {student.student_name}, ID: {student.student_id}")
 student.add_points(80)
 print(student.get_current_score())
@@ -14,18 +14,13 @@ try:
 except ValueError:
     print("ValueError: Cannot add negative points!")
 
-print("COURSE PORTAL")
+print("\n=== COURSE PORTAL ===")
 portal = CoursePortal("Math 123")
 portal.accept_submission("Alex")
 portal.lock_portal()
-
+try:
+    portal.accept_submission("Alex")
+except ValueError:
+    print("ValueError: Deadline has passed. Submission rejected.")
 
 #PRACTICAL 2
-
-
-
-
-
-
-
-

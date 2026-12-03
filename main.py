@@ -29,3 +29,12 @@ from portal import CoursePortal
 from quiz_task import Quiz
 from essay_task import Essay
 from auto_grader import BatchGrader
+
+
+print("\n=== FINALS WEEK ===")
+
+student = StudentProfile("Sofia Roda", "0118")
+print(f"Student Name: {student.student_name}, ID: {student.student_id}")
+
+portal = CoursePortal("ComputerScience 118")
+portal.accept_submission(student.student_name)

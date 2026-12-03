@@ -24,3 +24,8 @@ except ValueError:
     print("ValueError: Deadline has passed. Submission rejected.")
 
 #PRACTICAL 2
+from student import StudentProfile
+from portal import CoursePortal
+from quiz_task import Quiz
+from essay_task import Essay
+from auto_grader import BatchGrader

@@ -14,7 +14,7 @@ try:
 except ValueError:
     print("ValueError: Cannot add negative points!")
 
-
+print("COURSE PORTAL")
 portal = CoursePortal("Math 123")
 portal.accept_submission("Alex")
 portal.lock_portal()
